@@ -1,12 +1,12 @@
 ---
 title: AsyncQueue 异步队列
-description: @ai-zen/async-queue 的核心说明：基于 async iterator 的异步队列，支持生产者-消费者与竞争消费者模式，并提供简易背压控制。
+description: 多生产者多消费者（MCMP）异步队列：for await 逐条消费、takeAll 按批取走并可传过滤条件，自带输入/输出阀门与背压控制。
 outline: deep
 ---
 
 # AsyncQueue 异步队列
 
-AsyncQueue 是一个 TypeScript 类，实现了 `Symbol.asyncIterator` 接口，可被 `for-await-of` 循环消费。它解决的是「生产者异步产生若干值，一个或多个消费者异步消费这些值」的问题，常用于限制并发数量（如网络请求、任务调度）。
+专为高并发异步编程设计的多生产者多消费者队列（MCMP）。实现 `Symbol.asyncIterator`，可用 `for await` 逐条消费；`takeAll(filter?)` 一次取走一批并可传入过滤条件。输入/输出阀门（`pauseInput()` / `pauseOutput()`）与 `backpressure(max)` 提供背压控制，避免快生产者淹没慢消费者。它也是 [`ai-zen/agents`](https://github.com/ai-zen/agents) 中事件驱动 Agent 的 inbox 队列。
 
 ## 核心特性
 

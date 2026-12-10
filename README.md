@@ -1,6 +1,6 @@
 # AsyncQueue
 
-AsyncQueue is a TypeScript class that provides a simple asynchronous queue implementation. It implements the `Symbol.asyncIterator` interface, allowing it to be used in `for-await-of` loops. This enables one or multiple consumers to process items in the queue asynchronously.
+A multi-producer, multi-consumer (MCMP) queue for high-concurrency async code. It implements `Symbol.asyncIterator`, so a consumer can drain it one item at a time with `for await`, and `takeAll(filter?)` removes a batch in one go. Input and output valves (`pauseInput()` / `pauseOutput()`) plus `backpressure(max)` keep fast producers from swamping slow consumers. It is the inbox queue behind the event-driven agents in [`ai-zen/agents`](https://github.com/ai-zen/agents).
 
 ## Installation
 

@@ -1,6 +1,6 @@
 # 异步队列（AsyncQueue）
 
-AsyncQueue 是一个 TypeScript 类，提供了一个简单的异步队列实现。它实现了 `Symbol.asyncIterator` 接口，允许其在 `for-await-of` 循环中使用。这使得一个或多个消费者可以异步地处理队列中的项目。
+专为高并发异步编程设计的多生产者多消费者队列（MCMP）。实现 `Symbol.asyncIterator`，可用 `for await` 逐条消费；`takeAll(filter?)` 一次取走一批并可传入过滤条件。输入/输出阀门（`pauseInput()` / `pauseOutput()`）与 `backpressure(max)` 提供背压控制，避免快生产者淹没慢消费者。它也是 [`ai-zen/agents`](https://github.com/ai-zen/agents) 中事件驱动 Agent 的 inbox 队列。
 
 ## 安装
 

@@ -1,7 +1,7 @@
 {
   "name": "@ai-zen/async-queue",
   "version": "1.7.0-alpha.0",
-  "description": "AsyncQueue is a TypeScript class that provides a simple asynchronous queue implementation. It implements the `Symbol.asyncIterator` interface, allowing it to be used in `for-await-of` loops. This enables one or multiple consumers to process items in the queue asynchronously.",
+  "description": "Multi-producer multi-consumer (MCMP) async queue for high-concurrency TypeScript: for-await streaming, filtered batch takeAll, input/output valves and backpressure.",
   "keywords": [
     "async",
     "queue",
@@ -11,7 +11,12 @@
     "iterator",
     "for-await-of",
     "concurrent",
-    "competing-consumers pattern"
+    "competing-consumers pattern",
+    "mcmp",
+    "multi-producer",
+    "multi-consumer",
+    "backpressure",
+    "producer-consumer"
   ],
   "type": "module",
   "main": "./dist/index.cjs",
