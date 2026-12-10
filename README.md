@@ -2,6 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/@ai-zen/async-queue?style=flat-square)](https://www.npmjs.com/package/@ai-zen/async-queue)
 [![npm downloads](https://img.shields.io/npm/dm/@ai-zen/async-queue?style=flat-square)](https://www.npmjs.com/package/@ai-zen/async-queue)
+[![GitHub release](https://img.shields.io/github/v/release/ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/releases)
 [![node](https://img.shields.io/node/v/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/package.json)
 [![types](https://img.shields.io/npm/types/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/docs/en/api/index.md)
 [![license](https://img.shields.io/npm/l/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/LICENSE)

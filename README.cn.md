@@ -2,6 +2,7 @@
 
 [![npm 版本](https://img.shields.io/npm/v/@ai-zen/async-queue?style=flat-square)](https://www.npmjs.com/package/@ai-zen/async-queue)
 [![npm 下载量](https://img.shields.io/npm/dm/@ai-zen/async-queue?style=flat-square)](https://www.npmjs.com/package/@ai-zen/async-queue)
+[![GitHub 最新发布](https://img.shields.io/github/v/release/ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/releases)
 [![Node 版本](https://img.shields.io/node/v/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/package.json)
 [![类型声明](https://img.shields.io/npm/types/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/docs/zh/api/index.md)
 [![许可证](https://img.shields.io/npm/l/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/LICENSE)
