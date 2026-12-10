@@ -1,6 +1,6 @@
 {
   "name": "@ai-zen/async-queue",
-  "version": "1.7.0-alpha.0",
+  "version": "1.7.0",
   "description": "Multi-producer multi-consumer (MCMP) async queue for high-concurrency TypeScript: for-await streaming, filtered batch takeAll, input/output valves and backpressure.",
   "keywords": [
     "async",
@@ -22,6 +22,10 @@
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",

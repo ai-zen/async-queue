@@ -1,5 +1,13 @@
 # 异步队列（AsyncQueue）
 
+[![npm 版本](https://img.shields.io/npm/v/@ai-zen/async-queue?style=flat-square)](https://www.npmjs.com/package/@ai-zen/async-queue)
+[![npm 下载量](https://img.shields.io/npm/dm/@ai-zen/async-queue?style=flat-square)](https://www.npmjs.com/package/@ai-zen/async-queue)
+[![Node 版本](https://img.shields.io/node/v/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/package.json)
+[![类型声明](https://img.shields.io/npm/types/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/docs/zh/api/index.md)
+[![许可证](https://img.shields.io/npm/l/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/LICENSE)
+
+[English](./README.md) | **中文**
+
 专为高并发异步编程设计的多生产者多消费者队列（MCMP）。实现 `Symbol.asyncIterator`，可用 `for await` 逐条消费；`takeAll(filter?)` 一次取走一批并可传入过滤条件。输入/输出阀门（`pauseInput()` / `pauseOutput()`）与 `backpressure(max)` 提供背压控制，避免快生产者淹没慢消费者。它也是 [`ai-zen/agents`](https://github.com/ai-zen/agents) 中事件驱动 Agent 的 inbox 队列。
 
 ## 安装

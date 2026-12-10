@@ -9,6 +9,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 _Nothing yet._
 
+## [1.7.0] - 2026-12-10
+
+Promotes `1.7.0-alpha.0` to stable. No behavioural changes since the alpha: the
+gates described below are what ships. Packaging and docs were cleaned up on the way.
+
+### Changed
+
+- The package blurb now says what the queue actually is: a multi-producer,
+  multi-consumer (MCMP) queue with `for await` streaming, filtered batch `takeAll`,
+  input/output valves and backpressure, and notes that it is the inbox queue behind
+  the event-driven agents in [`ai-zen/agents`](https://github.com/ai-zen/agents).
+  Keywords gained `mcmp`, `multi-producer`, `multi-consumer`, `backpressure` and
+  `producer-consumer`.
+- The published tarball is limited to `dist/` through the `files` field, so build and
+  editor configs (`.vscode/`, `rolldown.config.ts`, `tsconfig.json`, `vitest.config.ts`)
+  no longer ship. A `LICENSE` file is now included, matching the declared MIT license.
+
 ## [1.7.0-alpha.0] - 2026-11-17
 
 The gates release. The queue used to have a single terminal signal (`done()`)
@@ -203,7 +220,8 @@ separate operations.
   number mentioned in the commit history, so no dated 1.0.0 entry is claimed
   here.
 
-[Unreleased]: https://github.com/ai-zen/async-queue/compare/v1.7.0-alpha.0...HEAD
+[Unreleased]: https://github.com/ai-zen/async-queue/compare/v1.7.0...HEAD
+[1.7.0]: https://github.com/ai-zen/async-queue/compare/v1.7.0-alpha.0...v1.7.0
 [1.7.0-alpha.0]: https://github.com/ai-zen/async-queue/compare/v1.6.0...v1.7.0-alpha.0
 [1.6.0]: https://github.com/ai-zen/async-queue/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/ai-zen/async-queue/compare/v1.3.2...v1.5.0

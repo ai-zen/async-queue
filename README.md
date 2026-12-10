@@ -1,5 +1,13 @@
 # AsyncQueue
 
+[![npm version](https://img.shields.io/npm/v/@ai-zen/async-queue?style=flat-square)](https://www.npmjs.com/package/@ai-zen/async-queue)
+[![npm downloads](https://img.shields.io/npm/dm/@ai-zen/async-queue?style=flat-square)](https://www.npmjs.com/package/@ai-zen/async-queue)
+[![node](https://img.shields.io/node/v/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/package.json)
+[![types](https://img.shields.io/npm/types/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/docs/en/api/index.md)
+[![license](https://img.shields.io/npm/l/@ai-zen/async-queue?style=flat-square)](https://github.com/ai-zen/async-queue/blob/main/LICENSE)
+
+**English** | [中文](./README.cn.md)
+
 A multi-producer, multi-consumer (MCMP) queue for high-concurrency async code. It implements `Symbol.asyncIterator`, so a consumer can drain it one item at a time with `for await`, and `takeAll(filter?)` removes a batch in one go. Input and output valves (`pauseInput()` / `pauseOutput()`) plus `backpressure(max)` keep fast producers from swamping slow consumers. It is the inbox queue behind the event-driven agents in [`ai-zen/agents`](https://github.com/ai-zen/agents).
 
 ## Installation

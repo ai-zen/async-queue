@@ -2,10 +2,10 @@
   "name": "async-queue",
   "npm": "@ai-zen/async-queue",
   "description": {
-    "zh": "异步队列库（async iterator + 背压控制）",
-    "en": "Async queue library (async iterator + backpressure control)"
+    "zh": "多生产者多消费者（MCMP）异步队列：for await 逐条消费、takeAll 按批取走并可过滤、输入/输出阀门与背压控制",
+    "en": "Multi-producer multi-consumer (MCMP) async queue: for-await streaming, filtered batch takeAll, input/output valves and backpressure"
   },
-  "version": "1.3.2",
+  "version": "1.7.0",
   "docsRoot": "docs",
   "locales": ["zh", "en"],
   "defaultLocale": "zh",
